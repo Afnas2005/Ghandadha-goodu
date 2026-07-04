@@ -18,8 +18,8 @@ const nav = [
 ];
 
 const heroSlides = [
-  "2024/09/IMG_4494-1.png",
-  "2024/09/IMG_4492-1.png",
+  "optimized/hero-1.jpg",
+  "optimized/hero-2.jpg",
 ];
 
 const rooms = [
@@ -596,7 +596,7 @@ function Gallery() {
         eyebrow="Gallery"
         title="Photos from the retreat"
         text="Room galleries, dining photos, and event spaces preserved from the original WordPress upload library."
-        image="2024/09/IMG_4492-1.png"
+        image="optimized/hero-2.jpg"
       />
       {galleryGroups.map(([title, images]) => (
         <section className="section gallery-section" key={title} id={title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}>
