@@ -1,0 +1,110 @@
+[
+  {
+    "id": 2,
+    "type": "page",
+    "title": "Sample Page",
+    "slug": "sample-page",
+    "date": "2024-07-30 17:04:25",
+    "contentText": "n This is an example page. It's different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page that introduces them to potential site visitors. It might say something like this: n nn n Hi there! I'm a bike messenger by day, aspiring actor by night, and this is my website. I live in Los Angeles, have a great dog named Jack, and I like pi&#241;a coladas. (And gettin' caught in the rain.) n nn n ...or some",
+    "elementorDataSample": ""
+  },
+  {
+    "id": 52,
+    "type": "page",
+    "title": "Home",
+    "slug": "home",
+    "date": "2024-07-30 17:12:57",
+    "contentText": "Welcome to Gandhada Goodu Retreat Treasure Your Holidaysn One Of the Best Stay in South Bangalore n Contact Usn n n View Moren n n \"Nature’s charm, your perfect getaway.\" n Accomadation Four Sharing&nbsp;Pool View&nbsp;(Godavari) This room features a front portico, accommodates a minimum of 4 adults, includes 2 king-sized beds, and is designed as a quad room with one attached washroom. n n n Flat Screen TV n n n n Tea-coffee amenities n n n n Complimentary Wifi n n n Book Nown n Four Sharing Poo",
+    "elementorDataSample": "[{\"id\":\"23eebc2a\",\"elType\":\"section\",\"settings\":{\"gap\":\"no\",\"height\":\"min-height\",\"custom_height\":{\"unit\":\"px\",\"size\":581,\"sizes\":[]},\"background_background\":\"classic\",\"background_image\":{\"id\":474,\"url\":\"https:\\/\\/gandhadagoodu.com\\/wp-content\\/uploads\\/2024\\/09\\/IMG_4494-1-scaled.png\",\"alt\":\"\",\"source\":\"library\",\"size\":\"\"},\"background_position\":\"center center\",\"background_size\":\"cover\",\"background_overlay_background\":\"classic\",\"background_overlay_color\":\"#3B3B3B\",\"content_width\":{\"unit\":\"px\",\"size\":600,\"sizes\":[]},\"margin\":{\"unit\":\"px\",\"top\":\"\",\"right\":0,\"bottom\":\"\",\"left\":0,\"isLinked\":true},"
+  },
+  {
+    "id": 160,
+    "type": "page",
+    "title": "Accomadation",
+    "slug": "accomadation",
+    "date": "2024-08-01 15:12:18",
+    "contentText": "n Four Sharing Pool View (Godavari) n This room features a front portico, accommodates a minimum of 4 adults, includes 2 king-sized beds, and is designed as a quad room with one attached washroom. n n n Flat Screen TV n n n n Tea-coffee amenities n n n n Complimentary Wifi n n n Photos &amp; Videos n n n Book Nown n n Four Sharing Pool View (Kaveri) n This room features two pool front balconies, accommodates a minimum of 4 adults, includes 2 king-sized beds, and is designed as a quad room with o",
+    "elementorDataSample": "[{\"id\":\"d04cbd3\",\"elType\":\"section\",\"settings\":{\"layout\":\"full_width\",\"gap\":\"no\",\"height\":\"min-height\",\"custom_height\":{\"unit\":\"px\",\"size\":300,\"sizes\":[]},\"background_background\":\"classic\",\"background_image\":{\"id\":255,\"url\":\"https:\\/\\/new.gandhadagooduretreat.com\\/wp-content\\/uploads\\/2024\\/08\\/DSC01606-1024x684-1.jpg\",\"alt\":\"\",\"source\":\"library\",\"size\":\"\"},\"background_position\":\"center center\",\"background_size\":\"initial\",\"background_overlay_background\":\"classic\",\"background_overlay_color\":\"#3B3B3B\",\"background_ypos\":{\"unit\":\"px\",\"size\":-267,\"sizes\":[]},\"background_repeat\":\"no-repeat\",\"eael_im"
+  },
+  {
+    "id": 163,
+    "type": "page",
+    "title": "About us",
+    "slug": "about-us",
+    "date": "2024-08-08 10:05:01",
+    "contentText": "/*! elementor - v3.23.0 - 25-07-2024 */n.elementor-heading-title{padding:0;margin:0;line-height:1}.elementor-widget-heading .elementor-heading-title[class*=elementor-size-]>a{color:inherit;font-size:inherit;line-height:inherit}.elementor-widget-heading .elementor-heading-title.elementor-size-small{font-size:15px}.elementor-widget-heading .elementor-heading-title.elementor-size-medium{font-size:19px}.elementor-widget-heading .elementor-heading-title.elementor-size-large{font-size:29px}.elementor-",
+    "elementorDataSample": "[{\"id\":\"1675dcf9\",\"elType\":\"section\",\"settings\":{\"layout\":\"full_width\",\"gap\":\"no\",\"height\":\"min-height\",\"custom_height\":{\"unit\":\"px\",\"size\":300,\"sizes\":[]},\"background_background\":\"classic\",\"background_image\":{\"id\":\"\",\"url\":\"https:\\/\\/new.gandhadagooduretreat.com\\/wp-content\\/plugins\\/elementor\\/assets\\/images\\/placeholder.png\"},\"background_position\":\"center center\",\"background_size\":\"cover\",\"background_overlay_background\":\"classic\",\"background_overlay_color\":\"#3B3B3B\",\"background_ypos\":{\"unit\":\"px\",\"size\":-267,\"sizes\":[]}},\"elements\":[{\"id\":\"1fd3bba\",\"elType\":\"column\",\"settings\":{\"_column_siz"
+  },
+  {
+    "id": 166,
+    "type": "page",
+    "title": "Contact Us",
+    "slug": "contact-us",
+    "date": "2024-08-08 10:05:46",
+    "contentText": "/*! elementor - v3.23.0 - 25-07-2024 */n.elementor-heading-title{padding:0;margin:0;line-height:1}.elementor-widget-heading .elementor-heading-title[class*=elementor-size-]>a{color:inherit;font-size:inherit;line-height:inherit}.elementor-widget-heading .elementor-heading-title.elementor-size-small{font-size:15px}.elementor-widget-heading .elementor-heading-title.elementor-size-medium{font-size:19px}.elementor-widget-heading .elementor-heading-title.elementor-size-large{font-size:29px}.elementor-",
+    "elementorDataSample": "[{\"id\":\"2fdd6992\",\"elType\":\"section\",\"settings\":{\"layout\":\"full_width\",\"gap\":\"no\",\"height\":\"min-height\",\"custom_height\":{\"unit\":\"px\",\"size\":300,\"sizes\":[]},\"background_background\":\"classic\",\"background_image\":{\"id\":58,\"url\":\"https:\\/\\/new.gandhadagooduretreat.com\\/wp-content\\/uploads\\/2024\\/07\\/DSC01640-scaled-1.jpg\",\"alt\":\"\",\"source\":\"library\",\"size\":\"\"},\"background_position\":\"bottom center\",\"background_size\":\"cover\",\"background_overlay_background\":\"classic\",\"background_overlay_color\":\"#3B3B3B\",\"background_ypos\":{\"unit\":\"px\",\"size\":-267,\"sizes\":[]},\"background_repeat\":\"no-repeat\"},\"elements\":"
+  },
+  {
+    "id": 193,
+    "type": "page",
+    "title": "Gallery",
+    "slug": "gallery",
+    "date": "2024-08-08 10:53:16",
+    "contentText": "/*! elementor-pro - v3.23.0 - 15-07-2024 */n.elementor-gallery__container{min-height:1px}.elementor-gallery-item{position:relative;overflow:hidden;display:block;text-decoration:none;border:solid var(--image-border-width) var(--image-border-color);border-radius:var(--image-border-radius)}.elementor-gallery-item__content,.elementor-gallery-item__overlay{height:100%;width:100%;position:absolute;top:0;left:0}.elementor-gallery-item__overlay{mix-blend-mode:var(--overlay-mix-blend-mode);transition-dur",
+    "elementorDataSample": "[{\"id\":\"3923e6a\",\"elType\":\"container\",\"settings\":[],\"elements\":[{\"id\":\"bb1934c\",\"elType\":\"widget\",\"settings\":{\"content_width\":\"full\",\"gallery_type\":\"multiple\",\"galleries\":[{\"gallery_title\":\" Godavari \",\"_id\":\"6837df3\",\"multiple_gallery\":[{\"id\":499,\"url\":\"https:\\/\\/new.gandhadagooduretreat.com\\/wp-content\\/uploads\\/2024\\/10\\/Copy-of-IMG_9368-scaled-1.jpg\"},{\"id\":501,\"url\":\"https:\\/\\/new.gandhadagooduretreat.com\\/wp-content\\/uploads\\/2024\\/10\\/IMG_9019-scaled-1.jpg\"},{\"id\":502,\"url\":\"https:\\/\\/new.gandhadagooduretreat.com\\/wp-content\\/uploads\\/2024\\/10\\/IMG_8991-scaled-1.jpg\"},{\"id\":503,\"url\":\"h"
+  },
+  {
+    "id": 244,
+    "type": "page",
+    "title": "Dining",
+    "slug": "dining",
+    "date": "2024-08-28 06:57:52",
+    "contentText": "/*! elementor - v3.23.0 - 25-07-2024 */n.elementor-heading-title{padding:0;margin:0;line-height:1}.elementor-widget-heading .elementor-heading-title[class*=elementor-size-]>a{color:inherit;font-size:inherit;line-height:inherit}.elementor-widget-heading .elementor-heading-title.elementor-size-small{font-size:15px}.elementor-widget-heading .elementor-heading-title.elementor-size-medium{font-size:19px}.elementor-widget-heading .elementor-heading-title.elementor-size-large{font-size:29px}.elementor-",
+    "elementorDataSample": "[{\"id\":\"64ef28a\",\"elType\":\"section\",\"settings\":{\"layout\":\"full_width\",\"gap\":\"no\",\"height\":\"min-height\",\"custom_height\":{\"unit\":\"px\",\"size\":300,\"sizes\":[]},\"background_background\":\"classic\",\"background_image\":{\"id\":272,\"url\":\"https:\\/\\/new.gandhadagooduretreat.com\\/wp-content\\/uploads\\/2024\\/08\\/IMG_4496-scaled.jpg\",\"alt\":\"\",\"source\":\"library\",\"size\":\"\"},\"background_position\":\"center center\",\"background_size\":\"cover\",\"background_overlay_background\":\"classic\",\"background_overlay_color\":\"#3B3B3B\",\"background_ypos\":{\"unit\":\"px\",\"size\":-267,\"sizes\":[]},\"margin_mobile\":{\"unit\":\"px\",\"top\":\"136\",\"righ"
+  },
+  {
+    "id": 302,
+    "type": "page",
+    "title": "Wedding &amp; Events",
+    "slug": "wedding-events",
+    "date": "2024-08-31 16:17:07",
+    "contentText": "n Welcome to n Gandhada Goodu Retreat n We know how important it is to make your dream wedding a reality, whether its a grand ceremony or an intimate affair, we’ll go the extra mile to host a beautiful and memorable event for you and your guests. n n Welcomr to ourn Photo Gallery n /*! elementor-pro - v3.23.0 - 15-07-2024 */n.elementor-gallery__container{min-height:1px}.elementor-gallery-item{position:relative;overflow:hidden;display:block;text-decoration:none;border:solid var(--image-border-wid",
+    "elementorDataSample": "[{\"id\":\"18668d1\",\"elType\":\"section\",\"settings\":{\"layout\":\"full_width\",\"gap\":\"no\",\"height\":\"min-height\",\"custom_height\":{\"unit\":\"px\",\"size\":300,\"sizes\":[]},\"background_background\":\"classic\",\"background_image\":{\"id\":307,\"url\":\"https:\\/\\/new.gandhadagooduretreat.com\\/wp-content\\/uploads\\/2024\\/08\\/wedding-slider0.jpg\",\"alt\":\"\",\"source\":\"library\",\"size\":\"\"},\"background_position\":\"bottom center\",\"background_size\":\"initial\",\"background_overlay_background\":\"classic\",\"background_overlay_color\":\"#3B3B3B\",\"background_ypos\":{\"unit\":\"px\",\"size\":-267,\"sizes\":[]},\"background_repeat\":\"no-repeat\"},\"elements\":"
+  },
+  {
+    "id": 699,
+    "type": "page",
+    "title": "Shop",
+    "slug": "shop",
+    "date": "2025-06-19 11:33:28",
+    "contentText": "",
+    "elementorDataSample": ""
+  },
+  {
+    "id": 700,
+    "type": "page",
+    "title": "Cart",
+    "slug": "cart",
+    "date": "2025-06-19 11:33:28",
+    "contentText": "n n n n n nn n n You may be interested in… n nn n n n n nn n n n n nn n n nn n n nn n n nn n n nn n n nn n n n nn n n nn n n nn n n n n nn n n Your cart is currently empty! n nn n n nn n New in store n nn n n",
+    "elementorDataSample": ""
+  },
+  {
+    "id": 701,
+    "type": "page",
+    "title": "Checkout",
+    "slug": "checkout",
+    "date": "2025-06-19 11:33:28",
+    "contentText": "n n n n nn n n nn n n nn n n nn n n nn n n nn n n nn n n nn n n nn n n nn n n nn n n n nn n n n n nn n n nn n n nn n n nn n n nn n n nn n n n n n",
+    "elementorDataSample": ""
+  },
+  {
+    "id": 702,
+    "type": "page",
+    "title": "My account",
+    "slug": "my-account",
+    "date": "2025-06-19 11:33:28",
+    "contentText": "[woocommerce_my_account]",
+    "elementorDataSample": ""
+  }
+]
