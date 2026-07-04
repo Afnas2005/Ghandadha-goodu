@@ -1,0 +1,375 @@
+[
+  {
+    "id": 52,
+    "title": "Home",
+    "slug": "home",
+    "text": [],
+    "images": [],
+    "error": "Expected ',' or '}' after property value in JSON at position 8623 (line 1 column 8624)"
+  },
+  {
+    "id": 160,
+    "title": "Accomadation",
+    "slug": "accomadation",
+    "text": [],
+    "images": [],
+    "error": "Expected ',' or '}' after property value in JSON at position 1560 (line 1 column 1561)"
+  },
+  {
+    "id": 163,
+    "title": "About us",
+    "slug": "about-us",
+    "text": [],
+    "images": [],
+    "error": "Expected ',' or '}' after property value in JSON at position 19782 (line 1 column 19783)"
+  },
+  {
+    "id": 166,
+    "title": "Contact Us",
+    "slug": "contact-us",
+    "text": [
+      {
+        "type": "heading",
+        "key": "title",
+        "text": "Get In Touch"
+      },
+      {
+        "type": "form",
+        "key": "button_text",
+        "text": "Send"
+      },
+      {
+        "type": "icon-list",
+        "key": "icon_list",
+        "text": "Gandhada Goodu Retreat, Aralalu Village, Torebekuppe, Kanakapura, Karnataka 562117, India"
+      },
+      {
+        "type": "icon-list",
+        "key": "icon_list",
+        "text": "+91 9845369644"
+      },
+      {
+        "type": "icon-list",
+        "key": "icon_list",
+        "text": "booking@gandhadagooduretreat.com"
+      },
+      {
+        "type": "heading",
+        "key": "title",
+        "text": "Location"
+      }
+    ],
+    "images": [
+      {
+        "type": "section",
+        "key": "background_image",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/07/DSC01640-scaled-1.jpg"
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "title": "Gallery",
+    "slug": "gallery",
+    "text": [],
+    "images": [
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/Copy-of-IMG_9368-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9019-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_8991-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9022-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_8990_jpg-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9015-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9012-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9010_jpg-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9008_jpg-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9004-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_8999-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_8998-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_8996_jpg-1-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": " Godavari ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_8987-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/08/b20f8a6f-c109-4b36-9dee-3320abebbb70-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/08/b9691103-b328-4697-b007-be414350eb9c-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9370-1-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9368-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9371-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9364-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9045-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9033-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/DSC01712-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Kaveri ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/Copy-of-Copy-of-IMG_9274-2-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9428-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9440-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9441-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9446-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9443-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9418-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9417-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9412-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/5d42f79b-f41a-4bed-8438-dde23e78fe03-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9401-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/DSC01716-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Narmada ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9442-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Couples Room A/C",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2025/04/DSC_0396-scaled.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Ganga",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9274-2-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Ganga",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9271-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Ganga",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9286-1-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Ganga",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9285-1-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Ganga",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9284-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Ganga",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/46534af6-9256-4ec8-9a5c-3c077e1610a1-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Ganga",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/d4275c43-5c0e-4f26-9372-fe13eb80e5c1-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Tunga ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/Copy-of-Copy-of-IMG_9274-2-1-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Tunga ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/Copy-of-IMG_9271-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Tunga ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9285-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Tunga ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/IMG_9286-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Tunga ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/92b84292-fbeb-4c3c-bc61-eb428deb90b8-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Tunga ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/3b0deb1b-c0db-4495-9d3a-7559281c20dc-scaled-1.jpg"
+      },
+      {
+        "type": "gallery",
+        "key": "Tunga ",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/10/4d8abd0a-6c06-44d7-a85d-342cbf7fbb2f-scaled-1.jpg"
+      }
+    ]
+  },
+  {
+    "id": 244,
+    "title": "Dining",
+    "slug": "dining",
+    "text": [
+      {
+        "type": "heading",
+        "key": "title",
+        "text": "Experience Luxury and Warm Hospitality"
+      },
+      {
+        "type": "text-editor",
+        "key": "editor",
+        "text": "Gandhada Goodu Retreat offers an unlimited buffet with a diverse selection of vegetarian and non-vegetarian dishes. The spread includes a variety of North Indian, South Indian, and Chinese cuisine, catering to different tastes and preferences."
+      },
+      {
+        "type": "button",
+        "key": "text",
+        "text": "Download Menu"
+      }
+    ],
+    "images": [
+      {
+        "type": "section",
+        "key": "background_image",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2024/08/IMG_4496-scaled.jpg"
+      },
+      {
+        "type": "image",
+        "key": "image",
+        "url": "https://new.gandhadagooduretreat.com/wp-content/uploads/2025/04/Buffet_Food_Menu.pdf"
+      }
+    ]
+  },
+  {
+    "id": 302,
+    "title": "Wedding &amp; Events",
+    "slug": "wedding-events",
+    "text": [],
+    "images": [],
+    "error": "Expected ',' or '}' after property value in JSON at position 944 (line 1 column 945)"
+  }
+]
