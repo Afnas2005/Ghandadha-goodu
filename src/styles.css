@@ -387,19 +387,6 @@ h3 {
   border-radius: 8px;
 }
 
-.video-block {
-  padding: 0 clamp(18px, 5vw, 72px) clamp(58px, 8vw, 108px);
-  background: #fff;
-}
-
-.video-block iframe {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background: #111;
-  border: 0;
-  border-radius: 8px;
-}
-
 .image-stack {
   display: grid;
   grid-template-columns: 1fr 0.72fr;
@@ -412,6 +399,7 @@ h3 {
 .feature-band img,
 .food-grid img,
 .masonry img,
+.masonry video,
 .room-card img {
   width: 100%;
   border-radius: 8px;
@@ -489,11 +477,25 @@ h3 {
 }
 
 .amenities li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
   padding: 10px 12px;
   background: var(--soft);
   border-radius: 6px;
   font-size: 0.92rem;
   font-weight: 700;
+}
+
+.amenities svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: var(--green);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
 }
 
 .text-link {
@@ -525,8 +527,7 @@ h3 {
 }
 
 .food-grid,
-.masonry,
-.video-grid {
+.masonry {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
@@ -536,7 +537,8 @@ h3 {
   height: 260px;
 }
 
-.masonry img {
+.masonry img,
+.masonry video {
   height: 280px;
 }
 
@@ -544,16 +546,115 @@ h3 {
   scroll-margin-top: 110px;
 }
 
-.video-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+.videos-section {
+  overflow: hidden;
+  background: #fff;
 }
 
-.video-grid iframe {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border: 0;
-  border-radius: 8px;
+.media-carousel {
+  display: flex;
+  gap: clamp(14px, 2vw, 26px);
+  align-items: center;
+  margin: 10px calc(clamp(18px, 5vw, 72px) * -1) 0;
+  padding: 28px clamp(18px, 5vw, 72px) 36px;
+  overflow-x: auto;
+  overflow-y: visible;
+  scroll-padding-inline: clamp(18px, 5vw, 72px);
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.media-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.media-card {
+  position: relative;
+  flex: 0 0 clamp(230px, 29vw, 420px);
+  height: clamp(250px, 34vw, 460px);
+  overflow: hidden;
   background: #111;
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+  cursor: pointer;
+  opacity: 0.72;
+  scroll-snap-align: center;
+  transform: scale(0.9);
+  transition: opacity 220ms ease, transform 220ms ease, box-shadow 220ms ease;
+}
+
+.media-card.active {
+  z-index: 2;
+  opacity: 1;
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.28);
+  transform: scale(1.06);
+}
+
+.media-card img,
+.media-card video,
+.media-card iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.volume-toggle {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 3;
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.volume-toggle:hover {
+  background: rgba(0, 0, 0, 0.78);
+  transform: translateY(-1px);
+}
+
+.volume-toggle svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.media-card iframe {
+  border: 0;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+}
+
+.carousel-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  background: var(--line);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 160ms ease, width 160ms ease;
+}
+
+.carousel-dots button.active {
+  width: 28px;
+  background: var(--green);
 }
 
 .testimonials {
@@ -591,6 +692,15 @@ h3 {
   color: #173f34;
   font-size: clamp(2.7rem, 4.2vw, 4.6rem);
   line-height: 1;
+}
+
+.testimonial-shell .media-carousel {
+  margin: -14px -24px 0;
+  padding: 24px 24px 34px;
+}
+
+.testimonial-shell .carousel-dots {
+  margin-bottom: 44px;
 }
 
 .testimonial-slider {
@@ -684,7 +794,8 @@ h3 {
 
 .social-proof {
   display: grid;
-  grid-template-columns: repeat(4, minmax(190px, 1fr));
+  grid-template-columns: repeat(2, minmax(190px, 320px));
+  justify-content: center;
   gap: clamp(34px, 5vw, 94px);
   max-width: 1680px;
   margin: 86px auto 0;
@@ -719,21 +830,9 @@ h3 {
   font-weight: 900;
 }
 
-.google-icon {
-  color: #4285f4;
-}
-
-.facebook-icon {
-  color: #3156a3;
-  font-size: 2.3rem;
-}
-
-.instagram-icon {
-  color: #e1306c;
-}
-
-.maps-icon {
-  color: #25a55f;
+.proof-icon svg {
+  width: 31px;
+  height: 31px;
 }
 
 .proof-circle strong {
@@ -794,12 +893,31 @@ h3 {
 }
 
 .contact-form input,
-.contact-form textarea {
+.contact-form textarea,
+.contact-form select {
   width: 100%;
   padding: 13px 14px;
   border: 1px solid var(--line);
   border-radius: 6px;
   font: inherit;
+}
+
+.event-form-section {
+  background: #fff;
+}
+
+.event-form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 980px;
+}
+
+.event-form .full-field,
+.event-form button {
+  grid-column: 1 / -1;
+}
+
+.event-form button {
+  justify-self: start;
 }
 
 .site-footer {
@@ -867,16 +985,22 @@ h3 {
   text-decoration: none;
 }
 
-.footer-socials a:nth-child(1) {
-  background: #ff351f;
+.footer-socials svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
 }
 
-.footer-socials a:nth-child(2) {
+.footer-socials .facebook {
+  background: #3156a3;
+}
+
+.footer-socials .instagram {
   background: linear-gradient(135deg, #f9ce34, #ee2a7b, #6228d7);
 }
 
-.footer-socials a:nth-child(3) {
-  background: #3156a3;
+.footer-socials .youtube {
+  background: #ff351f;
 }
 
 .footer-links h2,
@@ -901,25 +1025,7 @@ h3 {
   text-decoration: none;
 }
 
-.footer-contact {
-  position: relative;
-}
-
-.footer-contact::before {
-  position: absolute;
-  inset: 36px 0 auto 10%;
-  height: 180px;
-  content: "";
-  background:
-    linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.08)),
-    radial-gradient(ellipse at center, rgba(255, 255, 255, 0.22), transparent 65%);
-  opacity: 0.45;
-  pointer-events: none;
-}
-
 .footer-contact p {
-  position: relative;
-  z-index: 1;
   display: grid;
   grid-template-columns: 90px 1fr;
   gap: 10px;
@@ -994,6 +1100,7 @@ h3 {
   .contact-grid,
   .about-home,
   .room-card,
+  .event-form,
   .footer-main {
     grid-template-columns: 1fr;
   }
@@ -1001,7 +1108,6 @@ h3 {
   .room-grid,
   .food-grid,
   .masonry,
-  .video-grid,
   .testimonial-cards,
   .social-proof {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1098,7 +1204,6 @@ h3 {
   .room-grid,
   .food-grid,
   .masonry,
-  .video-grid,
   .stats,
   .amenities,
   .testimonial-cards,
