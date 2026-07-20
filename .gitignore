@@ -8,3 +8,5 @@ vite-preview.err.log
 vite-preview.pid
 wp-migration-source/
 gandhadagoodu-hostinger-build.zip
+.env
+.env.local
